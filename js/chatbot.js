@@ -3,7 +3,7 @@
 //
 //  >>> PASTE YOUR GOOGLE AI STUDIO API KEY ON THE LINE BELOW <<<
 // =====================================================================
-const GEMINI_API_KEY = "AQ.Ab8RN6INEgrjk_AzBA9-XE_0TeZG0slz1tEJwiaIk1Zy2OoZow";
+const GEMINI_API_KEY = "PASTE YOUR API KEY";
 
 // Main model: a Flash-Lite model, because Google's FREE plan gives it a much bigger daily limit.
 // (If Google retires a model name, the chat finds a working Flash model by itself.)
