@@ -1,2 +1,0 @@
-# Alpine-Ascent
-Alpine-Ascent
