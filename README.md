@@ -233,7 +233,7 @@ The layout was tested from small phones to large projector screens (320 px to 25
 
 ---
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
 [Open-Meteo](https://open-meteo.com/) · [Bootstrap](https://getbootstrap.com/) · [jQuery](https://jquery.com/) · [Font Awesome](https://fontawesome.com/) · [Google Fonts](https://fonts.google.com/) · [Netlify](https://www.netlify.com/) · [Google Gemini](https://ai.google.dev/)
 
